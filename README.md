@@ -50,3 +50,8 @@ The terminal needs to be at least 120 x 36.
 | Arrow keys | Player 2 |
 | Space | Start |
 | R | Restart |
+
+## What I learned
+
+- Random noise generation using a shift register
+- UART interfacing between a laptop and MCU
